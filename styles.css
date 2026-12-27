@@ -46,7 +46,7 @@ body {
 .hero {
   display: block;
   width: 100%;
-  max-width: 360px;
+  max-width: 560px;
   border-radius: 4px;
   margin-bottom: 32px;
 }
