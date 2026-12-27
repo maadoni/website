@@ -43,6 +43,14 @@ body {
   letter-spacing: -0.01em;
 }
 
+.hero {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  border-radius: 4px;
+  margin-bottom: 32px;
+}
+
 .intro {
   font-size: 19px;
   margin-bottom: 44px;
