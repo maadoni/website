@@ -51,6 +51,12 @@ body {
   margin-bottom: 32px;
 }
 
+@media (min-width: 621px) {
+  .hero {
+    max-width: 240px;
+  }
+}
+
 .intro {
   font-size: 19px;
   margin-bottom: 44px;
