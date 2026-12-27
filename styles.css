@@ -32,27 +32,6 @@ body {
   padding: 96px 24px 80px;
 }
 
-.top {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 56px;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.name {
-  font-size: 20px;
-  font-weight: 700;
-  text-decoration: none;
-  color: var(--text);
-  letter-spacing: -0.01em;
-}
-
-.name:hover {
-  color: var(--accent);
-}
-
 .intro {
   font-size: 19px;
   margin-bottom: 44px;
