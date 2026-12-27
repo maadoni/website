@@ -32,6 +32,17 @@ body {
   padding: 96px 24px 80px;
 }
 
+.top {
+  margin-bottom: 56px;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
 .intro {
   font-size: 19px;
   margin-bottom: 44px;
