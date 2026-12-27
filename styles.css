@@ -53,22 +53,6 @@ body {
   color: var(--accent);
 }
 
-nav {
-  display: flex;
-  gap: 20px;
-}
-
-nav a {
-  color: var(--muted);
-  text-decoration: none;
-  font-size: 15px;
-}
-
-nav a:hover,
-nav a.active {
-  color: var(--accent);
-}
-
 .intro {
   font-size: 19px;
   margin-bottom: 44px;
@@ -98,12 +82,6 @@ nav a.active {
   color: var(--text);
 }
 
-.rule {
-  border: none;
-  border-top: 1px solid var(--rule);
-  margin: 8px 0;
-}
-
 a {
   color: var(--accent);
   text-decoration-color: rgba(193, 82, 42, 0.35);
@@ -112,42 +90,6 @@ a {
 
 a:hover {
   text-decoration-color: var(--accent);
-}
-
-.page-title {
-  font-size: 30px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  margin: 0 0 28px;
-}
-
-.lede {
-  max-width: 600px;
-  color: var(--text);
-  margin-bottom: 40px;
-}
-
-.lede p {
-  margin: 0 0 16px;
-}
-
-.photo {
-  width: 100%;
-  border-radius: 4px;
-  display: block;
-  background: #e7e2d6;
-  border: 1px solid var(--rule);
-  object-fit: cover;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
-
-.gallery .photo {
-  aspect-ratio: 4 / 5;
 }
 
 footer {
@@ -173,8 +115,5 @@ footer a:hover {
   .row {
     grid-template-columns: 1fr;
     gap: 4px;
-  }
-  .gallery {
-    grid-template-columns: 1fr;
   }
 }
