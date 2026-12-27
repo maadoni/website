@@ -82,11 +82,25 @@ body {
   color: var(--text);
 }
 
+.player {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 audio {
-  width: 100%;
-  max-width: 360px;
+  max-width: 300px;
+  flex: 1 1 220px;
   height: 36px;
   accent-color: var(--accent);
+}
+
+.track {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--muted);
+  white-space: nowrap;
 }
 
 a {
