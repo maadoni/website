@@ -82,6 +82,13 @@ body {
   color: var(--text);
 }
 
+audio {
+  width: 100%;
+  max-width: 360px;
+  height: 36px;
+  accent-color: var(--accent);
+}
+
 a {
   color: var(--accent);
   text-decoration-color: rgba(193, 82, 42, 0.35);
