@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photography — Maher Adoni</title>
+<meta name="description" content="A photo grid by Maher Adoni.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+<div class="wrap wrap-wide">
+  <div class="top">
+    <span class="name">www.hellomaher.me</span>
+  </div>
+
+  <nav class="nav"><a href="index.html">Home</a></nav>
+
+  <div class="photo-grid" id="grid"></div>
+
+  <footer>
+    site &copy; <span id="year"></span> maadoni
+  </footer>
+</div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Add or remove photos here — just list the filenames in images/photography/
+const photos = [
+  'photo-1.jpg',
+  'photo-2.jpg'
+];
+
+const grid = document.getElementById('grid');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+
+photos.forEach(function (filename) {
+  const btn = document.createElement('button');
+  btn.className = 'thumb';
+  btn.type = 'button';
+  btn.setAttribute('aria-label', 'View photo');
+
+  const img = document.createElement('img');
+  img.src = 'images/photography/' + filename;
+  img.loading = 'lazy';
+  img.alt = '';
+
+  btn.appendChild(img);
+  btn.addEventListener('click', function () {
+    lightboxImg.src = img.src;
+    lightbox.hidden = false;
+  });
+
+  grid.appendChild(btn);
+});
+
+function closeLightbox() {
+  lightbox.hidden = true;
+  lightboxImg.src = '';
+}
+
+lightbox.addEventListener('click', closeLightbox);
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') closeLightbox();
+});
+</script>
+</body>
+</html>
