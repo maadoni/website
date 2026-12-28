@@ -94,7 +94,6 @@ audio {
 }
 
 .track {
-  font-style: italic;
   font-weight: 400;
   color: var(--muted);
   white-space: nowrap;
