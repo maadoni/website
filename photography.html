@@ -2,85 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="refresh" content="0; url=/portfolio/">
+<link rel="canonical" href="/portfolio/">
 <title>Photography — Maher Adoni</title>
-<meta name="description" content="A photo grid by Maher Adoni.">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
-<div class="wrap wrap-wide">
-  <div class="top">
-    <span class="full-name">Maher Adoni</span> &middot; <span class="name">www.hellomaher.me</span> &middot; <a href="index.html">Home</a>
-  </div>
-
-  <div class="photo-grid" id="grid"></div>
-
-  <footer>
-    site &copy; <span id="year"></span> maadoni
-  </footer>
-</div>
-
-<div class="lightbox" id="lightbox" hidden>
-  <img id="lightbox-img" src="" alt="">
-</div>
-
-<script>
-document.getElementById('year').textContent = new Date().getFullYear();
-
-// Add or remove photos here — just list the filenames in images/photography/
-const photos = [
-  'img-01.jpg',
-  'img-02.jpg',
-  'img-03.jpg',
-  'img-04.jpg',
-  'img-05.jpg',
-  'img-06.jpg',
-  'img-07.jpg',
-  'img-08.jpg',
-  'img-09.jpg',
-  'img-10.jpg',
-  'img-11.jpg',
-  'img-12.jpg',
-  'img-13.jpg',
-  'img-14.jpg',
-  'img-15.jpg',
-  'img-16.jpg'
-];
-
-const grid = document.getElementById('grid');
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = document.getElementById('lightbox-img');
-
-photos.forEach(function (filename) {
-  const btn = document.createElement('button');
-  btn.className = 'thumb';
-  btn.type = 'button';
-  btn.setAttribute('aria-label', 'View photo');
-
-  const img = document.createElement('img');
-  img.src = 'images/photography/' + filename;
-  img.loading = 'lazy';
-  img.alt = '';
-
-  btn.appendChild(img);
-  btn.addEventListener('click', function () {
-    lightboxImg.src = img.src;
-    lightbox.hidden = false;
-  });
-
-  grid.appendChild(btn);
-});
-
-function closeLightbox() {
-  lightbox.hidden = true;
-  lightboxImg.src = '';
-}
-
-lightbox.addEventListener('click', closeLightbox);
-document.addEventListener('keydown', function (e) {
-  if (e.key === 'Escape') closeLightbox();
-});
-</script>
+<p>This page moved to <a href="/portfolio/">/portfolio</a>.</p>
 </body>
 </html>
